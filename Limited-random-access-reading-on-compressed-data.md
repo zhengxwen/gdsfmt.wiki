@@ -8,7 +8,8 @@
     * of 10,000 random positions, read a 32-bit integer
     * compression ratio is maximized for each method
     * Raw, ZIP, ZIP_RA, LZ4 and LZ4_RA
-* Running time (MacBook Pro, Retina, 13-inch, Late 2013, 2.8 GHz Intel Core i7, 16 GB 1600 MHz DDR3):
+* Running time:
+    * MacBook Pro, Retina, 13-inch, Late 2013, 2.8 GHz Intel Core i7, 16 GB 1600 MHz DDR3
 
 | Method              | Raw  | ZIP    | ZIP_RA | LZ4   | LZ4_RA |
 |:--------------------|:-----|:-------|:-------|:------|:-------|
