@@ -1,2 +1,2 @@
 ### Examples
-1. [Limited Random Access on compressed data]()
+1. [Limited random-access reading on compressed data](https://github.com/zhengxwen/gdsfmt/wiki/Limited-random-access-reading-on-compressed-data)
