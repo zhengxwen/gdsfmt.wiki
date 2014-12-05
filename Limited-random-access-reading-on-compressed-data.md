@@ -25,6 +25,7 @@ library(gdsfmt)
 f <- createfn.gds("test.gds")
 
 set.seed(100)
+# 10,000,000 random 0,1 sequence of 32-bit integers
 v <- sample.int(2, 10*1000*1000, replace=TRUE) - 1L
 table(v)
 
@@ -53,6 +54,7 @@ n <- vector("list", length(compression))
 for (i in 1:length(n))
 	n[[i]] <- index.gdsn(f, paste0("I", i))
 
+# check all values
 z1 <- read.gdsn(n[[1]])
 for (i in 2:length(n))
 {
@@ -61,9 +63,11 @@ for (i in 2:length(n))
 }
 
 
+# 10,000 random positions
 set.seed(1000)
 idx <- sample.int(length(v), 10000)
 
+# for-loop each compression method
 for (i in 1:length(n))
 {
 	cat("Compression:", compression[i], "\n")
