@@ -18,7 +18,7 @@
 
 * R code:
 
-```
+```R
 library(gdsfmt)
 
 # cteate a GDS file
@@ -46,7 +46,7 @@ f
 closefn.gds(f)
 ```
 
-```
+```R
 # cteate a GDS file
 (f <- openfn.gds("test.gds"))
 
